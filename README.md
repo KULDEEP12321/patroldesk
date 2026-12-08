@@ -1,4 +1,4 @@
-# GuardTrack
+# PatrolDesk
 
 A comprehensive guard patrol tracking application with geofencing capabilities, session management, and real-time monitoring.
 
@@ -45,8 +45,7 @@ A comprehensive guard patrol tracking application with geofencing capabilities, 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/GuardTrack.git
-   cd GuardTrack
+   cd patroldesk
    ```
 
 2. **Install dependencies**

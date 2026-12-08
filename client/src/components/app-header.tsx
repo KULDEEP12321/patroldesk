@@ -64,7 +64,7 @@ export default function AppHeader({
         <div className="flex items-center justify-between mb-2">
           <div className="flex items-center space-x-3">
             <Shield className="text-primary text-xl" />
-            <h1 className="text-lg font-medium">Guard Patrol</h1>
+            <h1 className="text-lg font-medium">PatrolDesk</h1>
           </div>
           <div className="flex items-center space-x-2">
             <span className={`flex items-center text-xs px-2 py-1 rounded-full ${

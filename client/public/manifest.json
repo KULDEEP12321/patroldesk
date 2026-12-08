@@ -1,6 +1,6 @@
 {
-  "name": "Guard Patrol - Security Tracking App",
-  "short_name": "Guard Patrol",
+  "name": "PatrolDesk - Security Tracking App",
+  "short_name": "PatrolDesk",
   "description": "Mobile-first PWA for security guards to track patrol routes with offline GPS logging and geofencing capabilities",
   "start_url": "/",
   "display": "standalone",
@@ -24,11 +24,11 @@
   ],
   "screenshots": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 844' fill='%23121212'%3E%3Crect width='390' height='844' fill='%23121212'/%3E%3Ctext x='195' y='422' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='24'%3EGuard Patrol%3C/text%3E%3Ctext x='195' y='450' text-anchor='middle' fill='%23999999' font-family='sans-serif' font-size='14'%3ESecurity Tracking App%3C/text%3E%3C/svg%3E",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 844' fill='%23121212'%3E%3Crect width='390' height='844' fill='%23121212'/%3E%3Ctext x='195' y='422' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='24'%3EPatrolDesk%3C/text%3E%3Ctext x='195' y='450' text-anchor='middle' fill='%23999999' font-family='sans-serif' font-size='14'%3ESecurity Tracking App%3C/text%3E%3C/svg%3E",
       "sizes": "390x844",
       "type": "image/svg+xml",
       "form_factor": "narrow",
-      "label": "Guard Patrol main screen"
+      "label": "PatrolDesk main screen"
     }
   ],
   "features": [

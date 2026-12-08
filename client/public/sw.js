@@ -167,7 +167,7 @@ self.addEventListener('push', (event) => {
     };
 
     event.waitUntil(
-      self.registration.showNotification('Guard Patrol', options)
+      self.registration.showNotification('PatrolDesk', options)
     );
   }
 });
